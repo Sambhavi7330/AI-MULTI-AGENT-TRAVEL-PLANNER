@@ -1,0 +1,20 @@
+{
+    "sambhavi": {
+        "password": "$2b$12$j/tLiBQN.XuEnIsUo4mcWuswlvXt75cZM/xzPyrv8TJ914ZOwRiAq"
+    },
+    "sam": {
+        "password": "$2b$12$ubR.FWzKYSP1RKbnQg8PCO9OgzX9z9BvpyodgKrsGgdywr.Nn8uP6"
+    },
+    "veera": {
+        "password": "$2b$12$FymwUFzMXKz1ZXO4GM.CW.VEZ5KpPDB7l3ulWtvEVtUtpejHHUFaa"
+    },
+    "test@gmail.com": {
+        "password": "$2b$12$lZtfweu0WiSX2WWxJ5ph4udEQtJCeqTUZp6a2TJ.z0mM0ip8EYguK"
+    },
+    "veeranki.sambhavi12@gmail.com": {
+        "password": "$2b$12$sbB4uGGj2ErRl7tyUCHU.Ow.Hh95LyxZulNvpoHKJBiu7V3oW9ywC"
+    },
+    "veeranki.sambhavi12@gmail.com.com": {
+        "password": "$2b$12$sEOg3iyXoBrACcoeG11YPem.Wo9xpfRZSCUgghCteeDwh4k582CjW"
+    }
+}

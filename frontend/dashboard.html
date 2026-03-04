@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Travel Planner Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+    <meta charset="UTF-8">
+</head>
+<body>
+
+<div class="navbar">
+    <h2>AI Travel Planner</h2>
+    <div>
+        <button onclick="loadHistory()">History</button>
+        <button onclick="logout()">Logout</button>
+    </div>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h3>Create Travel Plan</h3>
+
+        <input type="text" id="destination" placeholder="Destination">
+        <input type="number" id="duration" placeholder="Days">
+        <input type="number" id="budget" placeholder="Budget">
+        <input type="number" id="people" placeholder="People">
+
+        <button onclick="generatePlan()">Generate Plan</button>
+        <button onclick="exportPDF()">Export PDF</button>
+        <button onclick="savePlan()">Save Plan</button>
+    </div>
+
+    <div class="card">
+        <h3>Itinerary</h3>
+        <div id="itinerary_section"></div>
+    </div>
+
+    <div class="card">
+        <h3>Budget Breakdown</h3>
+        <canvas id="budgetChart"></canvas>
+    </div>
+
+    <div class="card">
+        <h3>Booking</h3>
+        <div id="booking_section"></div>
+    </div>
+
+    <div class="card">
+        <h3>Travel Vlogs</h3>
+        <div id="video_section"></div>
+    </div>
+
+    <div class="card">
+    <h3>Rate This Plan</h3>
+
+    <div id="rating">
+        <span class="star" data-value="1">&#9733;</span>
+        <span class="star" data-value="2">&#9733;</span>
+        <span class="star" data-value="3">&#9733;</span>
+        <span class="star" data-value="4">&#9733;</span>
+        <span class="star" data-value="5">&#9733;</span>
+    </div>
+
+    <textarea id="feedback_text" placeholder="Write feedback..."></textarea>
+
+    <button onclick="submitFeedback()">Submit Feedback</button>
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/feedback.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: white;
+}
+
+.navbar {
+    background: #111;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar button {
+    margin-left: 10px;
+    padding: 8px 15px;
+    border: none;
+    background: #00c6ff;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.container {
+    padding: 20px;
+}
+
+.card {
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+}
+
+.card input, textarea {
+    width: 95%;
+    padding: 8px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: none;
+}
+
+.card button {
+    padding: 8px 15px;
+    margin-top: 5px;
+    border: none;
+    background: #00c6ff;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.star {
+    font-size: 28px;
+    cursor: pointer;
+    color: gray;
+}
+
+.star.active {
+    color: gold;
+}

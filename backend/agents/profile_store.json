@@ -1,0 +1,23 @@
+{
+    "sam": {
+        "preferred_places": [
+            "Charminar",
+            "Charminar",
+            "Charminar",
+            "Qutub Minar",
+            "Laad Bazaar",
+            "Charminar"
+        ],
+        "disliked_places": [],
+        "avg_budget": 0,
+        "preferred_style": "balanced",
+        "travel_frequency": 6
+    },
+    "veeranki.sambhavi12@gmail.com.com": {
+        "preferred_places": [],
+        "disliked_places": [],
+        "avg_budget": 0,
+        "preferred_style": "balanced",
+        "travel_frequency": 1
+    }
+}
